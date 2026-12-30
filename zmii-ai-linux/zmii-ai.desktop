@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=zmii-ai
+Comment=Очистка текста от скрытых символов, тире и признаков ИИ
+Exec=AppRun
+Icon=zmii-ai
+Categories=Utility;TextTools;
+Terminal=false
